@@ -10,10 +10,10 @@ namitakashi_llm
 bicycle-rule-drill
 kakashime
 rental-movie
+idobata-rental
 fuwafuwa-friend
 okashina_eikaiwa
 family-tree
 asu-wa-kaerou
 newsletter-unsubscribe-aid
-idobata-rental
 kushu
